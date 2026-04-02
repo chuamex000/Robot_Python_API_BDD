@@ -1,0 +1,15 @@
+# Python virtual environment
+.venv/
+
+# Robot Framework local results and reports
+results/
+log.html
+report.html
+output.xml
+
+# IntelliJ/IDE specific settings
+.idea/
+*.iml
+
+# Python cache
+__pycache__/
